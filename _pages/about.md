@@ -19,7 +19,7 @@ I am enthusiastic about building modern machine learning tools for empirical fin
 - Networks of retail investors. <a href="https://data.snf.ch/grants/grant/10006133" target="_blank" rel="noopener noreferrer">SNF grant</a>
 - Utility-optimal forecasting for portfolio selection.
 - Data-driven interpretable machine learning using symbolic regression. <a href="https://dl.acm.org/doi/10.1145/3712255.3734334" target="_blank" rel="noopener noreferrer">Conference paper discussing model selection consistency of symbolic regression</a>.
-- Long-context language modelling in finance. "<a href="http://dx.doi.org/10.2139/ssrn.5011898" target="_blank" rel="noopener noreferrer"> Working paper: All at Once: Long‑Context Language Modelling for Misreporting Detection and Disclosure Modification Measurement </a>" (with Minh Tri Phan, R&R at European Accounting Review). 
+- Long-context language modelling in finance. <a href="http://dx.doi.org/10.2139/ssrn.5011898" target="_blank" rel="noopener noreferrer"> Working paper: All at Once: Long‑Context Language Modelling for Misreporting Detection and Disclosure Modification Measurement </a> (with Minh Tri Phan, R&R at European Accounting Review). 
 
 If you are interested in my work, [get in touch](mailto:erik-jan.senn@unisg.ch) and we can have a chat!
 
